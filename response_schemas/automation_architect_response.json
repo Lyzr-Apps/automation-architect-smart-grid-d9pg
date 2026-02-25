@@ -1,0 +1,60 @@
+{
+  "agent_name": "Automation Architect",
+  "agent_id": "699ed02a86db8df09a1d9a2c",
+  "description": "Expert AI agent that transforms vague user requests into precise, executable automation workflows for platforms like Zapier, Make.com, n8n, and LangChain. Provides copy-ready technical blocks (JSON, YAML, Python, Node.js) with import instructions.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "executive_summary": "string",
+    "is_clarification_needed": "boolean",
+    "clarifying_questions": [
+      "string"
+    ],
+    "recommended_platform": "string",
+    "platform_reasoning": "string",
+    "visual_flow": [
+      "string"
+    ],
+    "workflow_payload": "string",
+    "payload_language": "string",
+    "import_instructions": [
+      "string"
+    ],
+    "complexity": "string",
+    "complexity_reasoning": "string",
+    "edge_cases": [
+      "string"
+    ]
+  },
+  "example_response": {
+    "executive_summary": "A 2-sentence summary of what the automation does",
+    "is_clarification_needed": false,
+    "clarifying_questions": [
+      "sample string"
+    ],
+    "recommended_platform": "The recommended automation platform (Zapier, Make.com, n8n, LangChain, Custom Code)",
+    "platform_reasoning": "Why this platform was recommended",
+    "visual_flow": [
+      "sample string"
+    ],
+    "workflow_payload": "The copy-ready code block (JSON/YAML/Python/Node.js) for the automation",
+    "payload_language": "The language/format of the payload (json, yaml, python, nodejs)",
+    "import_instructions": [
+      "sample string"
+    ],
+    "complexity": "Simple, Medium, or Complex",
+    "complexity_reasoning": "Why this complexity level was assigned",
+    "edge_cases": [
+      "sample string"
+    ]
+  },
+  "has_module_outputs": true,
+  "module_outputs_example": {
+    "artifact_files": [
+      {
+        "file_url": "https://example.com/image.png"
+      }
+    ]
+  }
+}

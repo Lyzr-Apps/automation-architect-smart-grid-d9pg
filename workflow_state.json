@@ -1,0 +1,21 @@
+{
+  "agents": [
+    {
+      "agent_id": "699ed02a86db8df09a1d9a2c",
+      "name": "Automation Architect",
+      "node_id": "automation_architect_agent",
+      "model": "openai/gpt-4.1",
+      "provider_id": "OpenAI",
+      "temperature": 0.3,
+      "top_p": 0.9,
+      "agent_type": "json",
+      "capabilities": {
+        "image_output": false,
+        "voice": false,
+        "file_output": false
+      }
+    }
+  ],
+  "rag_ids": [],
+  "schedules": []
+}

@@ -1,0 +1,32 @@
+{
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "User Automation Request",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "automation_architect_agent",
+      "type": "Agent",
+      "label": "Automation Architect",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "output_node",
+      "type": "Output",
+      "label": "Workflow Design Output",
+      "nodeCategory": "end"
+    }
+  ],
+  "edges": [
+    {
+      "source": "input_node",
+      "target": "automation_architect_agent"
+    },
+    {
+      "source": "automation_architect_agent",
+      "target": "output_node"
+    }
+  ]
+}
